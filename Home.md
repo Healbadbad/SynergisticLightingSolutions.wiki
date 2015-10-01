@@ -4,3 +4,5 @@ Welcome to the SynergisticLightingSolutions wiki!
 
 Install meteor.js at [https://www.meteor.com/install](https://www.meteor.com/install)
 
+## Useful Links
+Atmosphere.js: [https://atmospherejs.com/](https://atmospherejs.com/)
